@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+whisper
+torch
+sounddevice
+scipy
+numpy
+pydantic
+openai-whisper
